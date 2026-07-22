@@ -1,8 +1,7 @@
 # Salary Prediction using Polynomial Regression
 
 **Name:** Deep Talreja  
-**Registration Number:** 23BCE11375
-
+**Registration Number:** 23BCE11375  
 **Application Number:** IN26011633  
 **Batch Number:** 1A  
 **Email:** himanshu.23bce11375@vitbhopal.ac.in
