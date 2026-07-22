@@ -1,6 +1,6 @@
 # Salary Prediction using Polynomial Regression
 
-**Name:** Deep Talreja  
+**Name:** Himanshu Kumar  
 **Registration Number:** 23BCE11375  
 **Application Number:** IN26011633  
 **Batch Number:** 1A  
