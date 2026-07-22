@@ -1,10 +1,10 @@
 # Salary Prediction using Polynomial Regression
 
 **Name:** Deep Talreja  
-**Registration Number:** 23BCE11003  
-**Application Number:** IN26010914  
+**Registration Number:** 23BCE11375
+**Application Number:** IN26011633  
 **Batch Number:** 1A  
-**Email:** deep.23bce11003@vitbhopal.ac.in
+**Email:** himanshu.23bce11375@vitbhopal.ac.in
 
 ## Objective
 The objective of this assignment is to develop a Polynomial Regression model to estimate employee salaries based on their position level, addressing the inherently non-linear relationship between corporate hierarchy and compensation.
